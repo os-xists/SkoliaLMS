@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skolia – Browse courses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="nav"></div>
+<main class="container">
+<h1 class="page-title">Browse courses</h1><p class="muted" style="margin-top:8px">Find something new by title or category.</p>
+<form class="row row-wrap" id="search-form" style="margin:28px 0 16px">
+<input class="input" style="flex:1 1 300px;width:auto" type="search" id="search" aria-label="Search courses" placeholder="Search by title or category">
+<button class="btn btn-accent" type="submit">Search</button></form>
+<div class="row row-wrap" id="chips" style="gap:10px;margin-bottom:12px" aria-label="Categories"></div>
+<p class="muted" id="count" style="margin-bottom:20px" aria-live="polite"></p>
+<div class="grid" id="results"><p class="muted">Loading courses…</p></div>
+</main>
+<div id="footer"></div>
+<script src="js/app.js"></script>
+<script src="js/pages/courses.js"></script>
+</body>
+</html>

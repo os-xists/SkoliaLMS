@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skolia – Learn what matters to you</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="nav"></div>
+<main>
+<div class="container">
+  <section class="hero">
+    <div>
+      <span class="tag tag-warm">Open to every curious mind</span>
+      <h1 class="hero-title">Learn what matters to you, your way.</h1>
+      <p class="muted" style="font-size:18px;max-width:520px">Courses on study skills, careers, creativity, health, languages and life. Share what you know or pick up something new.</p>
+      <form class="row row-wrap" action="courses.html" method="get" style="margin-top:28px">
+        <input class="input" style="flex:1 1 260px;width:auto" type="search" name="search" aria-label="Search courses" placeholder="Search by title or category">
+        <button class="btn btn-accent" type="submit">Search</button>
+      </form>
+      <div class="row row-wrap" id="home-chips" style="margin-top:18px;gap:10px"></div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-arch"></div><div class="hero-sun"></div>
+      <div class="card hero-card"><span class="tag">In progress</span><h3 style="font-size:18px;margin:10px 0">Public Speaking with Confidence</h3><div class="progress"><i style="width:62%"></i></div></div>
+    </div>
+  </section>
+  <section class="section">
+    <h2 style="font-size:34px">One place for every kind of learner</h2>
+    <div class="grid" style="margin-top:24px">
+      <div class="card"><h3>Students</h3><p class="muted" style="margin-top:8px">Keep coursework, readings and revision in one tidy shelf and see progress at a glance.</p></div>
+      <div class="card"><h3>Instructors</h3><p class="muted" style="margin-top:8px">Create a course, add materials and let learners find you. No setup headaches.</p></div>
+      <div class="card"><h3>Lifelong learners</h3><p class="muted" style="margin-top:8px">Explore new skills at your own pace, from a career pivot to a personal passion.</p></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="row between row-wrap"><h2 style="font-size:34px">Newest courses</h2><a class="btn btn-outline" href="courses.html">View all</a></div>
+    <div class="grid" id="featured" style="margin-top:24px"><p class="muted">Loading courses…</p></div>
+  </section>
+  <section class="section"><div class="band"><div><h2 style="font-size:32px">Have something to teach?</h2><p>Publish your first course in minutes.</p></div><a class="btn btn-accent" href="course-form.html">Create a course</a></div></section>
+</div>
+</main>
+<div id="footer"></div>
+<script src="js/app.js"></script>
+<script src="js/pages/home.js"></script>
+</body>
+</html>

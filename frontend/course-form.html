@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skolia – Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="nav"></div>
+<main class="container" id="form-page">
+<h1 class="page-title" id="form-title">Create a course</h1>
+<p class="muted" style="margin-top:6px" id="form-intro">Share what you know. You can add materials right after saving.</p>
+<div class="split" style="margin-top:28px">
+<form class="card field wide" id="course-form" novalidate>
+<h2 style="font-size:22px">Course details</h2>
+<label for="title">Title</label><input class="input" id="title" name="title" placeholder="e.g. Public Speaking with Confidence" required>
+<label for="description">Description</label><textarea class="input" id="description" name="description" rows="5" placeholder="What will learners gain from this course?" required></textarea>
+<label for="category">Category</label><input class="input" id="category" name="category" list="category-list" placeholder="Choose or type a category" required><datalist id="category-list"></datalist>
+<p class="error-text" id="form-error" role="alert"></p>
+<div class="row row-wrap" style="margin-top:24px"><button class="btn" id="save-btn" type="submit">Create course</button><a class="btn btn-outline" href="my-learning.html">Cancel</a></div>
+</form>
+<div id="materials-panel"></div>
+</div></main>
+<div id="footer"></div>
+<script src="js/app.js"></script>
+<script src="js/pages/course-form.js"></script>
+</body>
+</html>

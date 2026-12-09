@@ -74,3 +74,4 @@ The other instructors are maya@, amara@, chen@, sofia@ and daniel@skolia.app (sa
 - The signed-in user is kept in the browser (`localStorage`) and the API checks `user_id` so only a course's creator can edit or delete it. This is a simple check for learning purposes, not real security. JWT would replace it later.
 - Tables are created automatically when the API starts.
 - Newest courses appear first on the homepage and in Browse, so new courses show up straight away.
+- This is a prototype not a full web app.

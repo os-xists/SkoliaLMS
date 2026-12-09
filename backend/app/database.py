@@ -9,7 +9,7 @@ load_dotenv()
 
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "mysql+pymysql://root:your_password@localhost:3306/skolia_db",
+    "mysql+pymysql://root:123456@localhost:3306/skolia_db2",
 )
 
 engine = create_engine(DATABASE_URL, pool_pre_ping=True)

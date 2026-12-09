@@ -1,5 +1,10 @@
 """Skolia API. Run from the backend folder with:  uvicorn app.main:app --reload"""
+import sys
 from pathlib import Path
+
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    __package__ = "app"
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
